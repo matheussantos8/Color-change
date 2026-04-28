@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+
+    <ion-title>Color-Change</ion-title>
+
+  </ion-toolbar>
+
+  </ion-header>
+
+  <ion-content class="ion-padding">
+
+  <div class="color-mixer-container">
+
+    <ion-item lines="none" class="item-r">
+      <ion-label slot="start">R</ion-label>
+      <ion-range name="r "min="0" max="255" [(ngModel)]="valR"></ion-range>
+    </ion-item>
+
+    <ion-item lines="none" class="item-g">
+      <ion-label slot="start">G</ion-label>
+      <ion-range name="g" min="0" max="255" [(ngModel)]="valG"></ion-range>
+    </ion-item>
+
+    <ion-item lines="none" class="item-b">
+      <ion-label slot="start">B</ion-label>
+      <ion-range name="b" min="0" max="255" [(ngModel)]="valB"></ion-range>
+    </ion-item>
+
+  </div>
+
+  <div class="area-botoes">
+    <ion-button expand="block" shape="round" (click)="mudarCorDoBotao()" [style.--background]="corDoBotao1">
+      1
+    </ion-button>
+    <ion-button expand="block" shape="round" color="warning" (click)="mudarCorDeFundo()">
+      2
+    </ion-button>
+  </div>
+  
+    
+
+     
+  
+      <ion-button expand="block" fill="clear" style="background-color: white; border-radius: 10px; box-shadow: 10px;">
+        <ion-back-button defaultHref="home" text="Voltar"></ion-back-button>
+      </ion-button>
+    
+  
+  </ion-content>
+
